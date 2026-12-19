@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon foreground: artist's palette with paint blobs, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFF8E7" android:fillType="evenOdd"
+        android:pathData="M54,31c16,0 29,9 29,21c0,9 -7,10 -12,10c-4,0 -6,3 -4,7c2,5 -3,9 -13,9c-16,0 -29,-11 -29,-24c0,-13 13,-23 29,-23z M53,68a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z" />
+    <path android:fillColor="#E53935" android:pathData="M35,50a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+    <path android:fillColor="#FDD835" android:pathData="M42,40a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+    <path android:fillColor="#43A047" android:pathData="M56,38a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+    <path android:fillColor="#8E24AA" android:pathData="M68,46a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+    <path android:fillColor="#1E88E5" android:pathData="M37.5,63a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+</vector>

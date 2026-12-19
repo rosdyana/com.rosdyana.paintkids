@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <rect width="108" height="108" fill="#29B6F6"/>
+  <circle cx="18" cy="20" r="3" fill="#FFF8E7"/><circle cx="92" cy="88" r="2.5" fill="#FFD54F"/><circle cx="90" cy="18" r="2" fill="#FFF8E7"/><circle cx="16" cy="88" r="2" fill="#FFD54F"/>
+  <g transform="translate(54,54) scale(1.25) translate(-54,-54)">
+    <path fill="#0288D1" fill-rule="evenodd" transform="translate(0,2.5)" d="M54,31c16,0 29,9 29,21c0,9 -7,10 -12,10c-4,0 -6,3 -4,7c2,5 -3,9 -13,9c-16,0 -29,-11 -29,-24c0,-13 13,-23 29,-23z M53,68a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z"/>
+    <path fill="#FFF8E7" fill-rule="evenodd" d="M54,31c16,0 29,9 29,21c0,9 -7,10 -12,10c-4,0 -6,3 -4,7c2,5 -3,9 -13,9c-16,0 -29,-11 -29,-24c0,-13 13,-23 29,-23z M53,68a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z"/>
+    <circle cx="40.5" cy="50" r="5.5" fill="#E53935"/>
+    <circle cx="47.5" cy="40" r="5.5" fill="#FDD835"/>
+    <circle cx="61.5" cy="38" r="5.5" fill="#43A047"/>
+    <circle cx="73.5" cy="46" r="5.5" fill="#8E24AA"/>
+    <circle cx="43" cy="63" r="5.5" fill="#1E88E5"/>
+  </g>
+</svg>
